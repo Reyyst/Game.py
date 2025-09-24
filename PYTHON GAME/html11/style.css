@@ -1,0 +1,15 @@
+body {
+    background-color: cornflowerblue;
+}
+
+.container-navbar{
+    background-color: #fff;
+}
+
+.ul-navbar{
+    background-color: aqua;
+}
+
+.li-navbar{
+    border: 1px solid red;
+}
